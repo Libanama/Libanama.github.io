@@ -3,13 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Libana — Développeuse Web & Web Mobile</title>
+    <title>Libana — Développeuse web React / TypeScript</title>
+    <meta name="description" content="Libana, développeuse web junior à Paris. React, TypeScript, Node.js et Symfony. Mes produits, mes projets et mon parcours.">
+    <meta property="og:title" content="Libana — Développeuse web React / TypeScript">
+    <meta property="og:description" content="Mes produits, mes projets et mon parcours, de la restauration au code.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://libanama.github.io/">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
-    <style>
-        @import url('style.css');
-    </style>
+    <link href="style.css" rel="stylesheet">
 </head>
 <body>
 
@@ -23,7 +26,7 @@
             <li><a href="#journey">Parcours</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
-        <button class="hamburger" id="hamburger" aria-label="Menu">
+        <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
             <span></span><span></span><span></span>
         </button>
     </nav>
@@ -36,20 +39,20 @@
             <div class="shape shape-3"></div>
         </div>
         <div class="hero-content">
-            <div class="hero-badge">Disponible pour un stage</div>
+            <div class="hero-badge">Ouverte aux opportunités</div>
             <h1 class="hero-title">
                 Libana<br>
                 <span class="highlight">Développeuse Web</span>
             </h1>
             <p class="hero-subtitle">
-                En reconversion professionnelle, passionnée par le développement web. 
-                Je crée des applications complètes, de la base de données à l'interface utilisateur.
+                Développeuse junior à Paris, je travaille en React et TypeScript.
+                Je construis des applications complètes et je publie mes propres produits.
             </p>
             <div class="hero-buttons">
                 <a href="#projects" class="btn-primary">
                     <i class="bi bi-rocket-takeoff"></i> Voir mes projets
                 </a>
-                <a href="https://github.com/Libanama" target="_blank" class="btn-secondary">
+                <a href="https://github.com/Libanama" target="_blank" rel="noopener" class="btn-secondary">
                     <i class="bi bi-github"></i> GitHub
                 </a>
             </div>
@@ -71,22 +74,22 @@
                     <div class="about-emoji">🎵</div>
                     <h4 style="font-size: 20px; font-weight: 700; color: var(--navy); margin-bottom: 12px;">De la restauration au code</h4>
                     <p style="font-size: 15px; color: var(--gray); line-height: 1.7;">
-                        Après 7 ans dans la restauration, j'ai décidé de suivre ma passion pour la technologie 
-                        et le développement web. Mon amour pour la culture turque et la musique traditionnelle 
+                        J'ai découvert le code en 2021, pendant les fermetures liées au Covid, en apprenant Python seule.
+                        Après 7 ans dans la restauration, j'en ai fait mon métier. La musique traditionnelle turque
                         a inspiré mon premier grand projet : SazStore.
                     </p>
                     <div class="about-stats">
                         <div class="stat-item">
                             <div class="stat-number">2</div>
-                            <div class="stat-label">Projets réalisés</div>
+                            <div class="stat-label">Produits publiés</div>
                         </div>
                         <div class="stat-item">
-                            <div class="stat-number">6+</div>
-                            <div class="stat-label">Technologies maîtrisées</div>
+                            <div class="stat-number">8</div>
+                            <div class="stat-label">Projets présentés ici</div>
                         </div>
                         <div class="stat-item">
-                            <div class="stat-number">7h</div>
-                            <div class="stat-label">De code par jour</div>
+                            <div class="stat-number">7 ans</div>
+                            <div class="stat-label">Dans la restauration</div>
                         </div>
                         <div class="stat-item">
                             <div class="stat-number">2026</div>
@@ -96,16 +99,16 @@
                 </div>
             </div>
             <div class="about-text">
-                <h3>Développeuse en formation DWWM</h3>
+                <h3>Développeuse web, certifiée DWWM</h3>
                 <p>
-                    Je suis actuellement en formation <span class="accent">Développeur Web et Web Mobile (DWWM)</span> 
-                    avec une soutenance prévue en avril 2026. Mon parcours atypique est une force : 
-                    la rigueur et le sens du service acquis dans la restauration se retrouvent dans ma façon de coder.
+                    J'ai obtenu le titre <span class="accent">Développeur Web et Web Mobile</span> en avril 2026.
+                    Depuis, je travaille surtout en <span class="accent">React et TypeScript</span>,
+                    avec une base solide en PHP et Symfony.
                 </p>
                 <p>
-                    Je développe des applications full-stack en utilisant PHP/Symfony côté backend et 
-                    React/JavaScript côté frontend. Je suis passionnée par la création de solutions complètes 
-                    et fonctionnelles.
+                    Je crée aussi mes propres produits et je raconte leur construction en public.
+                    En ce moment, j'explore le MCP, le protocole qui permet de donner des outils à une IA.
+                    Je développe avec l'aide de l'IA, et je sais expliquer mon code ligne par ligne.
                 </p>
                 <div class="about-tags">
                     <span class="about-tag">Autonome</span>
@@ -123,29 +126,32 @@
         <div class="section-header">
             <div class="section-tag">Compétences</div>
             <h2 class="section-title">Mon stack technique</h2>
-            <p class="section-desc">Les technologies que j'utilise au quotidien pour créer des applications web complètes.</p>
+            <p class="section-desc">React et TypeScript au quotidien, et de quoi construire le reste de l'application.</p>
         </div>
         <div class="skills-container">
-            <div class="skill-card">
-                <div class="skill-icon backend"><i class="bi bi-code-slash"></i></div>
-                <h3>Backend</h3>
-                <ul class="skill-list">
-                    <li>PHP 8</li>
-                    <li>Symfony 6</li>
-                    <li>Doctrine ORM</li>
-                    <li>Node.js</li>
-                    <li>Express</li>
-                </ul>
-            </div>
             <div class="skill-card">
                 <div class="skill-icon frontend"><i class="bi bi-palette"></i></div>
                 <h3>Frontend</h3>
                 <ul class="skill-list">
-                    <li>HTML5</li>
-                    <li>CSS3</li>
-                    <li>JavaScript</li>
                     <li>React</li>
-                    <li>Bootstrap 5</li>
+                    <li>TypeScript</li>
+                    <li>JavaScript</li>
+                    <li>Vite</li>
+                    <li>Tailwind CSS</li>
+                    <li>React Router</li>
+                    <li>HTML / CSS</li>
+                </ul>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon backend"><i class="bi bi-code-slash"></i></div>
+                <h3>Backend</h3>
+                <ul class="skill-list">
+                    <li>Node.js</li>
+                    <li>Express</li>
+                    <li>PHP 8</li>
+                    <li>Symfony 6</li>
+                    <li>Doctrine ORM</li>
+                    <li>API REST</li>
                 </ul>
             </div>
             <div class="skill-card">
@@ -153,19 +159,17 @@
                 <h3>Base de données</h3>
                 <ul class="skill-list">
                     <li>MySQL</li>
+                    <li>PostgreSQL</li>
                     <li>MongoDB</li>
-                    <li>phpMyAdmin</li>
                 </ul>
             </div>
             <div class="skill-card">
-                <div class="skill-icon tools"><i class="bi bi-tools"></i></div>
-                <h3>Outils</h3>
+                <div class="skill-icon other"><i class="bi bi-robot"></i></div>
+                <h3>IA et intégrations</h3>
                 <ul class="skill-list">
-                    <li>Git / GitHub</li>
-                    <li>VS Code</li>
-                    <li>Laragon</li>
-                    <li>Composer</li>
-                    <li>Docker (initiation)</li>
+                    <li>Serveurs MCP</li>
+                    <li>Claude Code</li>
+                    <li>Stripe</li>
                 </ul>
             </div>
             <div class="skill-card">
@@ -174,15 +178,18 @@
                 <ul class="skill-list">
                     <li>React Native</li>
                     <li>Expo</li>
+                    <li>Kotlin (initiation)</li>
                 </ul>
             </div>
             <div class="skill-card">
-                <div class="skill-icon other"><i class="bi bi-lightning"></i></div>
-                <h3>Intégrations</h3>
+                <div class="skill-icon tools"><i class="bi bi-tools"></i></div>
+                <h3>Outils</h3>
                 <ul class="skill-list">
-                    <li>Stripe API</li>
-                    <li>REST API</li>
-                    <li>Twig</li>
+                    <li>Git / GitHub</li>
+                    <li>VS Code</li>
+                    <li>Docker</li>
+                    <li>Vercel</li>
+                    <li>Composer</li>
                 </ul>
             </div>
         </div>
@@ -193,36 +200,169 @@
         <div class="section-header">
             <div class="section-tag">Projets</div>
             <h2 class="section-title">Mes réalisations</h2>
-            <p class="section-desc">Des projets concrets qui démontrent mes compétences en développement full-stack.</p>
+            <p class="section-desc">Mes produits d'abord, puis les projets qui m'ont appris le métier.</p>
         </div>
         <div class="projects-grid">
+            <!-- Nimbus -->
+            <div class="project-card">
+                <div class="project-header">
+                    <span class="project-badge badge-product">Produit</span>
+                    <h3>Nimbus</h3>
+                    <p>Un template de landing page pour lancer un SaaS, en vente sur ma boutique Gumroad.</p>
+                </div>
+                <div class="project-features">
+                    <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Bilingue français / anglais</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Mode sombre</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Responsive, du mobile au grand écran</span>
+                    </div>
+                </div>
+                <div class="project-tech">
+                    <span class="tech-tag">React 19</span>
+                    <span class="tech-tag">TypeScript</span>
+                    <span class="tech-tag">Vite</span>
+                    <span class="tech-tag">Tailwind CSS v4</span>
+                </div>
+                <div class="project-footer">
+                    <a href="https://nimbus-saas-landing.vercel.app" target="_blank" rel="noopener" class="project-link">
+                        <i class="bi bi-eye"></i> Voir la démo
+                    </a>
+                    <a href="https://libana.gumroad.com/l/ozojep" target="_blank" rel="noopener" class="project-link">
+                        <i class="bi bi-bag"></i> Gumroad
+                    </a>
+                </div>
+            </div>
+
+            <!-- MCP Server Starter -->
+            <div class="project-card">
+                <div class="project-header">
+                    <span class="project-badge badge-product">Open source</span>
+                    <h3>MCP Server Starter</h3>
+                    <p>Un point de départ gratuit pour créer son premier serveur MCP et le connecter à Claude Desktop.</p>
+                </div>
+                <div class="project-features">
+                    <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Deux outils prêts à lire et à copier</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Générateur de palette Tailwind inclus</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Guide pas à pas pour débuter</span>
+                    </div>
+                </div>
+                <div class="project-tech">
+                    <span class="tech-tag">TypeScript</span>
+                    <span class="tech-tag">Node.js</span>
+                    <span class="tech-tag">MCP SDK</span>
+                    <span class="tech-tag">Zod</span>
+                </div>
+                <div class="project-footer">
+                    <a href="https://github.com/Libanama/mcp-server-starter" target="_blank" rel="noopener" class="project-link">
+                        <i class="bi bi-github"></i> Voir le code
+                    </a>
+                    <a href="https://libana.gumroad.com/l/qxeomh" target="_blank" rel="noopener" class="project-link">
+                        <i class="bi bi-bag"></i> Gumroad
+                    </a>
+                </div>
+            </div>
+
+            <!-- Assistant RAG -->
+            <div class="project-card">
+                <div class="project-header">
+                    <span class="project-badge badge-react">React</span>
+                    <h3>Assistant de connaissances</h3>
+                    <p>Une application qui répond aux questions à partir des documents d'une entreprise, en citant ses sources. Projet à deux, à distance : je m'occupe du front.</p>
+                </div>
+                <div class="project-features">
+                    <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Connexion, documents et chat</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Front terminé avec des données de test</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Intégration de l'API en cours</span>
+                    </div>
+                </div>
+                <div class="project-tech">
+                    <span class="tech-tag">React 19</span>
+                    <span class="tech-tag">TypeScript</span>
+                    <span class="tech-tag">Vite</span>
+                    <span class="tech-tag">React Router</span>
+                    <span class="tech-tag">Axios</span>
+                </div>
+                <div class="project-footer">
+                    <a href="https://github.com/Libanama/front-rag" target="_blank" rel="noopener" class="project-link">
+                        <i class="bi bi-github"></i> Voir le code
+                    </a>
+                </div>
+            </div>
+
+            <!-- Reservation -->
+            <div class="project-card">
+                <div class="project-header">
+                    <span class="project-badge badge-symfony">PHP</span>
+                    <h3>Réservation en ligne</h3>
+                    <p>Le système de réservation d'un restaurant, en production.</p>
+                </div>
+                <div class="project-features">
+                    <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>E-mails de confirmation et d'annulation</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Tableau de bord, absences et liste noire</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Requêtes préparées, CSRF, limite anti-spam</span>
+                    </div>
+                </div>
+                <div class="project-tech">
+                    <span class="tech-tag">PHP</span>
+                    <span class="tech-tag">MySQL</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">PHPMailer</span>
+                </div>
+                <div class="project-footer">
+                    <span class="project-note"><i class="bi bi-lock"></i> Code privé</span>
+                </div>
+            </div>
+
             <!-- SazStore -->
             <div class="project-card">
                 <div class="project-header">
                     <span class="project-badge badge-symfony">Symfony 6</span>
                     <h3>SazStore</h3>
-                    <p>Plateforme e-commerce complète dédiée aux instruments de musique traditionnels turcs (Saz Baglama). Gestion complète du parcours d'achat.</p>
+                    <p>Une boutique en ligne d'instruments traditionnels turcs. Mon projet de certification.</p>
                 </div>
                 <div class="project-features">
                     <div class="feature-item">
                         <i class="bi bi-check-circle-fill"></i>
-                        <span>Authentification et rôles (Admin/Client)</span>
+                        <span>Panier et gestion du stock</span>
                     </div>
                     <div class="feature-item">
                         <i class="bi bi-check-circle-fill"></i>
-                        <span>Panier avec sessions Symfony et gestion du stock</span>
+                        <span>Paiement Stripe confirmé par webhook</span>
                     </div>
                     <div class="feature-item">
                         <i class="bi bi-check-circle-fill"></i>
-                        <span>Paiement sécurisé via Stripe</span>
-                    </div>
-                    <div class="feature-item">
-                        <i class="bi bi-check-circle-fill"></i>
-                        <span>Dashboard admin avec statistiques en temps réel</span>
-                    </div>
-                    <div class="feature-item">
-                        <i class="bi bi-check-circle-fill"></i>
-                        <span>Design responsive (Bootstrap 5)</span>
+                        <span>Espace admin avec statistiques</span>
                     </div>
                 </div>
                 <div class="project-tech">
@@ -230,55 +370,114 @@
                     <span class="tech-tag">Symfony 6</span>
                     <span class="tech-tag">MySQL</span>
                     <span class="tech-tag">Doctrine ORM</span>
-                    <span class="tech-tag">Stripe</span>
                     <span class="tech-tag">Bootstrap 5</span>
                     <span class="tech-tag">Twig</span>
                 </div>
                 <div class="project-footer">
-                    <a href="https://github.com/Libanama/sazstore" target="_blank" class="project-link">
-                        <i class="bi bi-github"></i> Voir le code <i class="bi bi-arrow-right"></i>
+                    <a href="https://sazstore.alwaysdata.net/" target="_blank" rel="noopener" class="project-link">
+                        <i class="bi bi-eye"></i> Voir le site
+                    </a>
+                    <a href="https://github.com/Libanama/sazstore" target="_blank" rel="noopener" class="project-link">
+                        <i class="bi bi-github"></i> Voir le code
                     </a>
                 </div>
             </div>
 
-            <!-- Blog React -->
+            <!-- RestoTVA -->
             <div class="project-card">
                 <div class="project-header">
-                    <span class="project-badge badge-react">React Native</span>
-                    <h3>SnapPic</h3>
-                    <p>Application mobile de photographie développée avec React Native et Expo. Permet de prendre des photos, les stocker dans une galerie et les gérer facilement.</p>
+                    <span class="project-badge badge-symfony">Symfony 6</span>
+                    <h3>RestoTVA</h3>
+                    <p>Un outil qui calcule la TVA à déclarer pour un restaurant, à partir de ses recettes et de ses achats.</p>
                 </div>
                 <div class="project-features">
                     <div class="feature-item">
                         <i class="bi bi-check-circle-fill"></i>
-                        <span>Caméra fonctionnelle (avant/arrière) avec filtres</span>
+                        <span>Recettes réparties par taux : 5,5 %, 10 %, 20 %</span>
                     </div>
                     <div class="feature-item">
                         <i class="bi bi-check-circle-fill"></i>
-                        <span>Authentification par email avec validation</span>
+                        <span>Tableau de bord mensuel</span>
                     </div>
                     <div class="feature-item">
                         <i class="bi bi-check-circle-fill"></i>
-                        <span>Gestion d'état avec Redux Toolkit
-</span>
+                        <span>Données isolées par utilisateur</span>
                     </div>
-                    <div class="feature-item">
-                        <i class="bi bi-check-circle-fill"></i>
-                        <span>Navigation avec Bottom Tab Navigator
+                </div>
+                <div class="project-tech">
+                    <span class="tech-tag">PHP 8</span>
+                    <span class="tech-tag">Symfony 6</span>
+                    <span class="tech-tag">MySQL</span>
+                    <span class="tech-tag">Doctrine ORM</span>
+                    <span class="tech-tag">Twig</span>
+                </div>
+                <div class="project-footer">
+                    <a href="https://github.com/Libanama/resto_tva" target="_blank" rel="noopener" class="project-link">
+                        <i class="bi bi-github"></i> Voir le code
+                    </a>
+                </div>
+            </div>
 
-</span>
+            <!-- Site traiteur -->
+            <div class="project-card">
+                <div class="project-header">
+                    <span class="project-badge badge-symfony">PHP</span>
+                    <h3>Site de traiteur</h3>
+                    <p>Un site réalisé pour un client, avec demande de devis en ligne et back-office sur mesure.</p>
+                </div>
+                <div class="project-features">
+                    <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Double authentification pour l'admin</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Protection CSRF et anti-force brute</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Vérification des fichiers envoyés</span>
+                    </div>
+                </div>
+                <div class="project-tech">
+                    <span class="tech-tag">PHP</span>
+                    <span class="tech-tag">MySQL</span>
+                    <span class="tech-tag">PHPMailer</span>
+                </div>
+                <div class="project-footer">
+                    <span class="project-note"><i class="bi bi-lock"></i> Code privé</span>
+                </div>
+            </div>
+
+            <!-- SnapPic -->
+            <div class="project-card">
+                <div class="project-header">
+                    <span class="project-badge badge-react">React Native</span>
+                    <h3>SnapPic</h3>
+                    <p>Une application mobile pour prendre des photos et les ranger dans une galerie.</p>
+                </div>
+                <div class="project-features">
+                    <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Caméra avant et arrière</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>Galerie avec suppression</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="bi bi-check-circle-fill"></i>
+                        <span>État géré avec Redux Toolkit</span>
                     </div>
                 </div>
                 <div class="project-tech">
                     <span class="tech-tag">React Native</span>
                     <span class="tech-tag">Expo</span>
                     <span class="tech-tag">Redux Toolkit</span>
-                    <span class="tech-tag">React Navigation</span>
-                    <span class="tech-tag">Expo Camera</span>
                 </div>
                 <div class="project-footer">
-                    <a href="https://github.com/Libanama/snapp-pic" target="_blank" class="project-link">
-                        <i class="bi bi-github"></i> Voir le code <i class="bi bi-arrow-right"></i>
+                    <a href="https://github.com/Libanama/snapp-pic" target="_blank" rel="noopener" class="project-link">
+                        <i class="bi bi-github"></i> Voir le code
                     </a>
                 </div>
             </div>
@@ -290,15 +489,15 @@
         <div class="section-header">
             <div class="section-tag">Parcours</div>
             <h2 class="section-title">Mon chemin</h2>
-            <p class="section-desc">De la restauration au développement web, un parcours de reconversion motivé par la passion.</p>
+            <p class="section-desc">De la restauration au développement web.</p>
         </div>
         <div class="journey-timeline">
             <div class="journey-item">
-                <div class="journey-dot current">🎯</div>
+                <div class="journey-dot current">🚀</div>
                 <div class="journey-content">
-                    <div class="journey-date">À partir de février 2026</div>
-                    <h4>Stage développement web</h4>
-                    <p>Recherche active d'un stage pour mettre en pratique mes compétences.</p>
+                    <div class="journey-date">Depuis avril 2026</div>
+                    <h4>Développeuse web et créatrice de produits</h4>
+                    <p>Projets en React et TypeScript, premier projet d'équipe à distance, puis mes deux premiers produits publiés en décembre 2026. Je cherche en parallèle un poste de développeuse.</p>
                 </div>
             </div>
             <div class="journey-item">
@@ -306,7 +505,7 @@
                 <div class="journey-content">
                     <div class="journey-date">Septembre 2025 - Avril 2026</div>
                     <h4>Formation DWWM</h4>
-                    <p>Développeur Web et Web Mobile — Formation intensive couvrant PHP, Symfony, JavaScript, React, bases de données et méthodologies de projet.</p>
+                    <p>Titre obtenu en avril 2026. PHP, Symfony, JavaScript, React, bases de données et méthodologies de projet.</p>
                 </div>
             </div>
             <div class="journey-item">
@@ -324,15 +523,25 @@
     <section id="contact">
         <div class="section-header">
             <div class="section-tag">Contact</div>
-            <h2 class="section-title">Travaillons ensemble</h2>
-            <p class="section-desc">Je suis disponible pour un stage de 2 mois ou plus à partir d'avril 2026. N'hésitez pas à me contacter !</p>
+            <h2 class="section-title">Discutons</h2>
+            <p class="section-desc">Je suis ouverte à un poste de développeuse web en CDI, CDD ou alternance. Une question sur un de mes produits ? Écrivez-moi aussi.</p>
         </div>
         <div class="contact-links">
-            <a href="https://github.com/Libanama" target="_blank" class="contact-card">
+            <a href="https://github.com/Libanama" target="_blank" rel="noopener" class="contact-card">
                 <i class="bi bi-github"></i>
                 <span>GitHub</span>
             </a>
-           
+            <a href="https://libana.gumroad.com" target="_blank" rel="noopener" class="contact-card">
+                <i class="bi bi-bag-fill"></i>
+                <span>Boutique</span>
+            </a>
+            <a href="https://dev.to/libanama" target="_blank" rel="noopener" class="contact-card">
+                <i class="bi bi-pencil-square"></i>
+                <span>Articles</span>
+            </a>
+            <a href="https://x.com/Libanama" target="_blank" rel="noopener" class="contact-card">
+                <i class="bi bi-twitter-x"></i>
+                <span>X</span>
             </a>
             <a href="mailto:libana.dev@gmail.com" class="contact-card">
                 <i class="bi bi-envelope-fill"></i>
@@ -343,7 +552,7 @@
 
     <!-- FOOTER -->
     <footer>
-        <p>&copy; 2026 Libana — Développeuse Web & Web Mobile</p>
+        <p>&copy; 2026 Libana — Développeuse web</p>
     </footer>
 
     <script>
@@ -354,14 +563,17 @@
         });
 
         // Hamburger menu
-        document.getElementById('hamburger').addEventListener('click', () => {
-            document.getElementById('navLinks').classList.toggle('active');
+        const hamburger = document.getElementById('hamburger');
+        hamburger.addEventListener('click', () => {
+            const open = document.getElementById('navLinks').classList.toggle('active');
+            hamburger.setAttribute('aria-expanded', open);
         });
 
         // Close menu on link click
         document.querySelectorAll('.nav-links a').forEach(link => {
             link.addEventListener('click', () => {
                 document.getElementById('navLinks').classList.remove('active');
+                hamburger.setAttribute('aria-expanded', false);
             });
         });
 
